@@ -1,0 +1,6 @@
+cases/
+_pycache_/
+*.pyc
+.DS_Store
+.venv/
+venv/
