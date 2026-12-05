@@ -1,4 +1,4 @@
-Advanced Endpoint Forensic and Memory Analysis Toolkit – Python-based macOS forensic triage with evidence collection, SHA-256 integrity verification, tamper detection and HTML reporting.
+Advanced Endpoint Forensic and Memory Analysis Toolkit – Python-based  forensic triage with evidence collection, SHA-256 integrity verification, tamper detection and HTML reporting.
 Advanced Endpoint Forensic and Memory Analysis Toolkit
 
 Project Overview
